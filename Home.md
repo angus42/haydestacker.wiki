@@ -10,26 +10,28 @@ Links:
 * https://tasmota.github.io/docs/
 * https://github.com/quartznet/quartznet
 * https://github.com/chkr1011/MQTTnet
+* https://github.com/aaubry/YamlDotNet
 
 # Design
 * Configuration of open-close-events: name, week days, opening time of day, closing time of day (may be expressed as duration).
 * Configuration of racks: name, MQTT topic, list of open-close-events to use.
 
-# Phase 1: Proof-Of-Concept
+# Roadmap
+## Phase 1: Proof-Of-Concept
 Configuration of racks and schedules via YAML.
 Open and close racks as scheduled.
 Log actions to file.
 
-# Phase 2: Initial Release
+## Phase 2: Initial Release
 Web interface with basic authentification for configuration of events and assigning them to racks. Must only be accessed from an encrypted WLAN, not from the internet!
 Monitor end positions via sensors connected to GPIO pins.
 Email messages in case of failure.
 
-# Phase 3: Brush up Release
+## Phase 3: Brush up Release
 Make it reliable.
 External access. Must support TLS, preferably with automatic Let's encrypt certificate creation and renewal.
 
-# Future Development
+## Future Development
 If this project gets installed at more than one horse stable and may even get other contributors.
 This phase should be driven by community feature requests.
 
